@@ -30,6 +30,7 @@ puis `npm run dev`.
 | Je veux changer…                         | Fichier                    |
 |------------------------------------------|----------------------------|
 | Nom, titre, présentation, ORCID          | `data/profil.yml`          |
+| Réalisations présentées sur l'accueil    | `data/realisations.yml`    |
 | Ajouter un projet ou une catégorie       | `data/projets.yml`         |
 | Compétences                              | `data/competences.yml`     |
 | CV (liste, dates) et PDF                 | `data/cv.yml`, `public/cv/`|

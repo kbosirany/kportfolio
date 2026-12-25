@@ -26,6 +26,15 @@ export interface Projet {
   description?: string;
   [cle: string]: unknown;
 }
+export interface Realisation {
+  id: string;
+  titre: string;
+  probleme: string;
+  role: string;
+  resultat?: string;
+  liens?: { texte: string; url: string; [cle: string]: unknown }[];
+  [cle: string]: unknown;
+}
 export interface Competence {
   id: string;
   nom: string;
@@ -42,6 +51,7 @@ export interface Cv {
 }
 
 export const profil = lire<Profil>('profil.yml');
+export const realisations = lire<Realisation[]>('realisations.yml');
 export const competences = lire<Competence[]>('competences.yml');
 const projetsYml = lire<{ categories: Categorie[]; projets: Projet[] }>(
   'projets.yml',

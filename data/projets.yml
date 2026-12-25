@@ -23,16 +23,32 @@ projets:
       description: "Créer, modéliser et générer des livres Quarto depuis R.",
       description_en: "Create, template and render Quarto books from R." }
   - { depot: kggplot, categorie: paquets-r, langage: R,
-      site: "https://kbosirany.github.io/kggplot/" }
-  - { depot: kleaflet.r, categorie: paquets-r, langage: R }
+      site: "https://kbosirany.github.io/kggplot/",
+      description: "Tracer un graphique ggplot2 complet avec un seul appel court.",
+      description_en: "Draw a complete ggplot2 graphic with a single short call." }
+  - { depot: kleaflet.r, categorie: paquets-r, langage: R,
+      description: "Créer une carte interactive Leaflet complète avec un seul appel court.",
+      description_en: "Draw a complete interactive Leaflet map with a single short call." }
   - { depot: kpkg.r, categorie: paquets-r, langage: R,
-      site: "https://kbosirany.github.io/kpkg.r/" }
-  - { depot: kutils, categorie: paquets-r, langage: R }
-  - { depot: kread, categorie: paquets-r, langage: R }
-  - { depot: kmetadata, categorie: paquets-r, langage: R }
-  - { depot: kcloud.r, categorie: paquets-r, langage: R }
+      site: "https://kbosirany.github.io/kpkg.r/",
+      description: "Créer un paquet R prêt à l'emploi : tests, documentation et intégration continue.",
+      description_en: "Create a ready-to-use R package: tests, documentation and continuous integration." }
+  - { depot: kutils, categorie: paquets-r, langage: R,
+      description: "Gérer la configuration, les chemins et le cache des données d'un projet R.",
+      description_en: "Manage the configuration, data paths and data cache of an R project." }
+  - { depot: kread, categorie: paquets-r, langage: R,
+      description: "Lire différents formats de fichiers dans R avec une seule fonction.",
+      description_en: "Read various file formats into R with a single function." }
+  - { depot: kmetadata, categorie: paquets-r, langage: R,
+      description: "Créer et charger les métadonnées de jeux de données R.",
+      description_en: "Create and load metadata for R datasets." }
+  - { depot: kcloud.r, categorie: paquets-r, langage: R,
+      description: "Lire et écrire des données dans R, en local ou dans le cloud (en développement).",
+      description_en: "Read and write data in R, locally or in the cloud (in development)." }
   # --- Python et outils ---
   - { depot: py-ktranscript, categorie: python, langage: Python,
       description: "Transcription de fichiers audio avec Whisper.",
       description_en: "Transcribe audio files using Whisper." }
-  - { depot: kwapor, categorie: python, langage: Python }
+  - { depot: kwapor, categorie: python, langage: Python,
+      description: "Télécharger et traiter les données satellitaires WaPOR de la FAO.",
+      description_en: "Download and process the FAO's WaPOR satellite data." }

@@ -1,0 +1,80 @@
+# Réalisations présentées sur l'accueil. Traduction : suffixe _en ou _mg.
+# N'écrire que ce qui est public ou vérifiable ; `resultat` et `liens` sont
+# facultatifs.
+- id: aude
+  titre: Volumes d'eau prélevables dans le bassin de l'Aude
+  titre_en: Water available for abstraction in the Aude basin
+  probleme: >-
+    La ressource en eau de l'Aude est sous forte pression. Combien pourra-t-on
+    y prélever avec le changement climatique ?
+  probleme_en: >-
+    Water resources in the Aude basin (southern France) are under heavy
+    pressure. How much can still be abstracted as the climate changes?
+  role: >-
+    J'ai construit un modèle hydrologique semi-distribué (GR4J et CemaNeige) à
+    partir des données de climat, de prélèvements et de gestion des ouvrages.
+    Je l'ai calibré, j'ai naturalisé les débits, puis calculé les volumes
+    prélevables.
+  role_en: >-
+    I built a semi-distributed hydrological model (GR4J and CemaNeige) from
+    climate, abstraction and reservoir management data. I calibrated it,
+    naturalised the flows and computed the volumes available for abstraction.
+  resultat: >-
+    Les volumes prélevables baissent nettement dans le scénario climatique
+    RCP 8.5. Les résultats du projet collectif Talanoa Water sont repris dans
+    le projet de territoire pour la gestion de l'eau (PTGE) de l'Aude.
+  resultat_en: >-
+    Available volumes drop markedly under the RCP 8.5 climate scenario. The
+    results of the wider Talanoa Water project are being reused in the Aude
+    basin's local water management plan (PTGE).
+  liens:
+    - texte: Mémoire (2023)
+      texte_en: Master's thesis (2023)
+      url: https://hal.inrae.fr/hal-04230749
+    - texte: Communication (2025)
+      texte_en: Conference paper (2025)
+      url: https://hal.science/hal-05178778
+    - texte: Projet Talanoa Water
+      texte_en: Talanoa Water project
+      url: https://talanoa-water-france.hub.inrae.fr/
+- id: optirrig
+  titre: OptirrigCORE, simuler et optimiser l'irrigation
+  titre_en: OptirrigCORE, simulating and optimising irrigation
+  probleme: >-
+    Choisir quand et combien irriguer demande de simuler ensemble la plante,
+    le sol et les apports d'eau.
+  probleme_en: >-
+    Deciding when and how much to irrigate means simulating the crop, the soil
+    and the water supply together.
+  role: >-
+    Je développe et maintiens, avec l'équipe, le paquet R du modèle Optirrig.
+    J'y programme la croissance de la plante et le bilan hydrique, je traite
+    les données expérimentales et je calibre le modèle, notamment pour le maïs
+    et le blé.
+  role_en: >-
+    With the team, I develop and maintain the R package of the Optirrig model.
+    I code crop growth and water balance processes, process experimental data
+    and calibrate the model for crops such as maize and wheat.
+  resultat: >-
+    Un paquet R libre, distribué par INRAE, dont je suis l'un des auteurs.
+  resultat_en: >-
+    An open-source R package, distributed by INRAE, of which I am a co-author.
+  liens:
+    - texte: Page du paquet
+      texte_en: Package page
+      url: https://inrae.r-universe.dev/OptirrigCORE
+- id: besoins-en-eau
+  titre: Besoins en eau des cultures irriguées en France, 2000-2100
+  titre_en: Water needs of irrigated crops in France, 2000-2100
+  probleme: >-
+    Préparer le partage de l'eau dans les territoires suppose d'estimer les
+    besoins des cultures irriguées, aujourd'hui et à long terme.
+  probleme_en: >-
+    Planning how water is shared locally requires estimates of what irrigated
+    crops need, both now and in the long term.
+  role: >-
+    J'ai créé une base de données spatiale des besoins en eau des principales
+    cultures irriguées en France, sur la période 2000-2100.
+  role_en: >-
+    I created a spatial database of the water needs of the main irrigated
+    crops in France, covering 2000 to 2100.
