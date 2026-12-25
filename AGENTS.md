@@ -15,6 +15,10 @@ accuracy, clarity, ease of update, accessibility, visual design.
 
 ## Decisions in force
 
+- 2026-12-25 (#4): the public contacts are the GitHub and ORCID profiles
+  only. Rejected: showing an email address or a LinkedIn profile.
+- 2026-12-25 (#4): the catalogue lists only repositories that a visitor
+  can open. CV repositories stay out.
 - 2026-12-25 (#2): the site targets recruiters and scientific partners.
   Rejected as main goals: promoting the R packages, a general personal
   page. The packages stay as proof of skill. The current content predates
