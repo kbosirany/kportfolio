@@ -1,6 +1,10 @@
 # kportfolio
 
-Portfolio de Kevin Bosirany Orlando : projets, CV et compétences, en
+> **Projet arrêté le 25 décembre 2026.** Le CV et ses liens directs (GitHub,
+> ORCID, HAL, LinkedIn) remplissent mieux le but. Le site reste en ligne, sans
+> mise à jour. Raisons dans [AGENTS.md](AGENTS.md).
+
+Portfolio de Kevin Bosirany Orlando : projets et compétences, en
 français, anglais et malgache.
 
 **But** : être recruté ou contacté pour mon expertise en modélisation de
@@ -33,7 +37,6 @@ puis `npm run dev`.
 | Réalisations présentées sur l'accueil    | `data/realisations.yml`    |
 | Ajouter un projet ou une catégorie       | `data/projets.yml`         |
 | Compétences                              | `data/competences.yml`     |
-| CV (liste, dates) et PDF                 | `data/cv.yml`, `public/cv/`|
 | Textes de l'interface dans chaque langue | `src/lib/i18n.ts`          |
 | Couleurs et polices                      | haut de `src/styles/global.css` |
 
@@ -60,13 +63,6 @@ Dans `data/projets.yml`, ajouter une ligne dans `projets` :
 
 `npm run check` vérifie que la catégorie existe et qu'il n'y a pas de doublon.
 
-## CV
-
-Les CV sont produits dans le dépôt [kcv](https://github.com/kbosirany/kcv).
-Pour les publier ici : copier les PDF à jour dans `public/cv/` (noms listés
-dans `data/cv.yml`). Un CV dont le fichier manque s'affiche « bientôt
-disponible ». Le lien à mettre sur le CV est celui du site.
-
 ## Mise en ligne (GitHub Pages)
 
 Une fois : *Settings > Pages > Source = GitHub Actions*. Ensuite, chaque
@@ -77,8 +73,7 @@ sont seulement vérifiées (`verification.yml`).
 ## Structure
 
 ```
-data/         Contenu (YAML) : profil, projets, compétences, CV
-public/cv/    PDF des CV
+data/         Contenu (YAML) : profil, réalisations, projets, compétences
 scripts/      verifier.mjs : cohérence de data/
 src/lib/      i18n.ts (langues, textes), donnees.ts (lecture de data/)
 src/vues/     Contenu de chaque page, partagé entre les trois langues

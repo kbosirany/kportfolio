@@ -15,6 +15,11 @@ accuracy, clarity, ease of update, accessibility, visual design.
 
 ## Decisions in force
 
+- 2026-12-25 (#8): the site is stopped and the repository archived. For
+  the goal above, a CV with direct links (GitHub, ORCID, HAL, LinkedIn) does
+  better, without a site to maintain. The published site stays online as it
+  is; its CV page, never filled, is removed. Reopen if there are demos to
+  show, freelance clients to win, or recruiters who ask for more than the CV.
 - 2026-12-25 (#4): the public contacts are the GitHub and ORCID profiles
   only. Rejected: showing an email address or a LinkedIn profile.
 - 2026-12-25 (#4): the catalogue lists only repositories that a visitor
@@ -26,9 +31,6 @@ accuracy, clarity, ease of update, accessibility, visual design.
 
 ## Contracts
 
-- `kbosirany/kcv` is the only source of the CVs: it opens a pull request
-  that puts the PDFs in `public/cv/`. Their names must match `fichier` in
-  `data/cv.yml`.
 - A push to `main` publishes the site.
 
 ## Language
@@ -44,5 +46,5 @@ npm run check
 npm run build
 ```
 
-`npm run check` covers categories, duplicates and missing PDFs only. It does
+`npm run check` covers categories and duplicates only. It does
 not see dead links or empty descriptions: check those by hand.

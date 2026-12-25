@@ -25,7 +25,7 @@ export const prefixe = (lang: Langue) =>
 export const chemin = (lang: Langue, page: string) =>
   `${base}${prefixe(lang)}${page}`;
 
-/** Retire base et langue d'une adresse : '/kportfolio/en/cv/' → '/cv/'. */
+/** Retire base et langue d'une adresse : '/kportfolio/en/projets/' → '/projets/'. */
 export function sansLangue(adresse: string) {
   const sans = adresse.startsWith(base) ? adresse.slice(base.length) : adresse;
   const m = sans.match(/^\/(en|mg)(\/.*)?$/);
@@ -47,13 +47,11 @@ type Textes = Record<string, string>;
 const fr: Textes = {
   'nav.accueil': 'Accueil',
   'nav.projets': 'Projets',
-  'nav.cv': 'CV',
   'nav.competences': 'Compétences',
   'nav.langue': 'Langue',
   'nav.menu': 'Ouvrir le menu',
   'accueil.projetsTitre': 'Projets',
   'accueil.projetsLien': 'Voir tous les projets',
-  'accueil.cvTitre': 'Mon CV',
   'accueil.github': 'Mon profil GitHub',
   'accueil.orcid': 'Mon profil ORCID',
   'accueil.realisationsTitre': 'Réalisations à INRAE',
@@ -64,26 +62,19 @@ const fr: Textes = {
   'projets.depot': 'Dépôt',
   'projets.site': 'Site',
   'projets.nombre': '{n} projets',
-  'cv.titre': 'CV',
-  'cv.telecharger': 'Télécharger',
-  'cv.bientot': 'Bientôt disponible',
-  'cv.maj': 'Mis à jour {date}',
-  'cv.source': 'Les CV sont générés dans le dépôt kcv.',
   'competences.titre': 'Compétences',
   'pied.code': 'fait avec Astro et quelques lignes de code',
-  'meta.description': 'Portfolio de {nom} : projets, CV et compétences',
+  'meta.description': 'Portfolio de {nom} : projets et compétences',
 };
 
 const en: Textes = {
   'nav.accueil': 'Home',
   'nav.projets': 'Projects',
-  'nav.cv': 'Résumé',
   'nav.competences': 'Skills',
   'nav.langue': 'Language',
   'nav.menu': 'Open menu',
   'accueil.projetsTitre': 'Projects',
   'accueil.projetsLien': 'See all projects',
-  'accueil.cvTitre': 'My résumé',
   'accueil.github': 'My GitHub profile',
   'accueil.orcid': 'My ORCID profile',
   'accueil.realisationsTitre': 'Work at INRAE',
@@ -94,27 +85,20 @@ const en: Textes = {
   'projets.depot': 'Repository',
   'projets.site': 'Website',
   'projets.nombre': '{n} projects',
-  'cv.titre': 'Résumé',
-  'cv.telecharger': 'Download',
-  'cv.bientot': 'Coming soon',
-  'cv.maj': 'Updated {date}',
-  'cv.source': 'Résumés are generated in the kcv repository.',
   'competences.titre': 'Skills',
   'pied.code': 'made with Astro and a few lines of code',
-  'meta.description': 'Portfolio of {nom}: projects, résumé and skills',
+  'meta.description': 'Portfolio of {nom}: projects and skills',
 };
 
 // Textes malgaches à faire relire par un locuteur natif.
 const mg: Textes = {
   'nav.accueil': 'Fandraisana',
   'nav.projets': 'Tetikasa',
-  'nav.cv': 'CV',
   'nav.competences': 'Fahaiza-manao',
   'nav.langue': 'Fiteny',
   'nav.menu': 'Sokafy ny menio',
   'accueil.projetsTitre': 'Tetikasa',
   'accueil.projetsLien': 'Hijery ny tetikasa rehetra',
-  'accueil.cvTitre': 'Ny CV-ko',
   'accueil.github': 'Ny pejy GitHub-ko',
   'accueil.orcid': 'Ny pejy ORCID-ko',
   'accueil.realisationsTitre': 'Zava-bita tao amin\'ny INRAE',
@@ -125,14 +109,9 @@ const mg: Textes = {
   'projets.depot': 'Repository',
   'projets.site': 'Tranokala',
   'projets.nombre': 'Tetikasa {n}',
-  'cv.titre': 'CV',
-  'cv.telecharger': 'Alaina',
-  'cv.bientot': 'Tsy ho ela',
-  'cv.maj': 'Havaozina {date}',
-  'cv.source': 'Ao amin\'ny repository kcv no amboarina ny CV.',
   'competences.titre': 'Fahaiza-manao',
   'pied.code': 'natao tamin\'ny Astro sy andalana kaody vitsivitsy',
-  'meta.description': 'Portfolio an\'i {nom}: tetikasa, CV ary fahaiza-manao',
+  'meta.description': 'Portfolio an\'i {nom}: tetikasa ary fahaiza-manao',
 };
 
 const textes: Record<Langue, Textes> = { fr, en, mg };

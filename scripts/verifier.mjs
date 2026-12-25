@@ -1,5 +1,5 @@
-// Vérifie la cohérence de data/ : catégories connues, fichiers de CV présents.
-import { existsSync, readFileSync } from 'node:fs';
+// Vérifie la cohérence de data/ : catégories connues, pas de doublon.
+import { readFileSync } from 'node:fs';
 import { load } from 'js-yaml';
 
 const lire = (f) => load(readFileSync(`data/${f}`, 'utf8'));
@@ -17,11 +17,6 @@ const doublons = projets.map((p) => p.depot).filter((d, i, t) => t.indexOf(d) !=
 for (const d of new Set(doublons)) {
   console.error(`✗ ${d} : projet en double`);
   erreurs++;
-}
-for (const cv of lire('cv.yml').cv) {
-  if (!existsSync(`public/${cv.fichier}`)) {
-    console.warn(`! ${cv.fichier} absent : affiché « bientôt disponible »`);
-  }
 }
 if (erreurs) process.exit(1);
 console.log(`✓ ${projets.length} projets, ${categories.length} catégories`);
