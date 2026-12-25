@@ -10,7 +10,7 @@ Test of an addition: does it help this visitor trust Kevin or contact him?
 Otherwise it stays out. In particular, the site shows a selection of
 achievements; the full list of repositories is on the GitHub profile.
 
-Quality attributes, in order (inferred on 2026-12-25, **to validate**):
+Quality attributes, in order (validated on 2026-12-25):
 accuracy, clarity, ease of update, accessibility, visual design.
 
 ## Decisions in force
