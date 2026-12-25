@@ -3,6 +3,14 @@
 Portfolio de Kevin Bosirany Orlando : projets, CV et compétences, en
 français, anglais et malgache.
 
+**But** : être recruté ou contacté pour mon expertise en modélisation de
+l'eau et des cultures. En une minute, un recruteur ou un partenaire
+scientifique doit comprendre ce que je sais faire, en voir des preuves et
+savoir comment me contacter.
+
+Un contenu a sa place ici s'il aide ce visiteur à me faire confiance ou à me
+contacter. Les décisions du projet sont dans [AGENTS.md](AGENTS.md).
+
 Site statique construit avec [Astro](https://astro.build) et Tailwind CSS,
 publié sur GitHub Pages : <https://kbosirany.github.io/kportfolio/>
 
