@@ -41,14 +41,6 @@ export interface Competence {
   items: string[];
   [cle: string]: unknown;
 }
-export interface Cv {
-  id: string;
-  titre: string;
-  langue: string;
-  fichier: string;
-  maj?: string;
-  [cle: string]: unknown;
-}
 
 export const profil = lire<Profil>('profil.yml');
 export const realisations = lire<Realisation[]>('realisations.yml');
@@ -58,7 +50,6 @@ const projetsYml = lire<{ categories: Categorie[]; projets: Projet[] }>(
 );
 export const categories = projetsYml.categories;
 export const projets = projetsYml.projets;
-export const cvYml = lire<{ source: string; cv: Cv[] }>('cv.yml');
 
 export const urlDepot = (p: Projet) =>
   `https://github.com/${profil.github}/${p.depot}`;
