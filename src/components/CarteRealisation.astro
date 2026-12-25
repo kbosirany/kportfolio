@@ -1,0 +1,32 @@
+---
+import { loc, traduire, type Langue } from '../lib/i18n';
+import type { Realisation } from '../lib/donnees';
+
+interface Props { realisation: Realisation; lang: Langue }
+const { realisation, lang } = Astro.props;
+// Les rubriques vides (résultat non public, par exemple) sont masquées.
+const rubriques = ['probleme', 'role', 'resultat']
+  .map((cle) => ({
+    titre: traduire(lang, `realisation.${cle}`),
+    texte: loc(realisation, cle, lang),
+  }))
+  .filter((r) => r.texte);
+---
+<article class="carte flex flex-col gap-4">
+  <h3 class="text-2xl text-accent">{loc(realisation, 'titre', lang)}</h3>
+  {rubriques.map((r) => (
+    <div>
+      <h4 class="font-code text-xs text-accent">{r.titre}</h4>
+      <p class="mt-1 text-sm text-encre">{r.texte}</p>
+    </div>
+  ))}
+  {realisation.liens && (
+    <div class="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-2 text-sm">
+      {realisation.liens.map((l) => (
+        <a href={l.url} class="text-accent hover:underline">
+          {loc(l, 'texte', lang)} ↗
+        </a>
+      ))}
+    </div>
+  )}
+</article>
