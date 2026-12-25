@@ -36,7 +36,7 @@ const mis_en_avant = projets.filter((p) => p.site).slice(0, 3);
 
   <section class="mx-auto max-w-5xl px-6 pb-16">
     <h2 class="titre-section">{t('accueil.realisationsTitre')}</h2>
-    <div class="mt-8 grid gap-5 lg:grid-cols-3">
+    <div class="mt-8 grid gap-5 md:grid-cols-2">
       {realisations.map((r) => <CarteRealisation realisation={r} lang={lang} />)}
     </div>
   </section>

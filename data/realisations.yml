@@ -63,18 +63,3 @@
     - texte: Page du paquet
       texte_en: Package page
       url: https://inrae.r-universe.dev/OptirrigCORE
-- id: besoins-en-eau
-  titre: Besoins en eau des cultures irriguées en France, 2000-2100
-  titre_en: Water needs of irrigated crops in France, 2000-2100
-  probleme: >-
-    Préparer le partage de l'eau dans les territoires suppose d'estimer les
-    besoins des cultures irriguées, aujourd'hui et à long terme.
-  probleme_en: >-
-    Planning how water is shared locally requires estimates of what irrigated
-    crops need, both now and in the long term.
-  role: >-
-    J'ai créé une base de données spatiale des besoins en eau des principales
-    cultures irriguées en France, sur la période 2000-2100.
-  role_en: >-
-    I created a spatial database of the water needs of the main irrigated
-    crops in France, covering 2000 to 2100.
